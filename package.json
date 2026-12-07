@@ -6,11 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name charquetech"
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^7.2.7",
-    "wrangler": "^4.54.0"
+    "vite": "^7.2.7"
   }
 }
